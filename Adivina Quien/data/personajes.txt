@@ -1,0 +1,8 @@
+Ana,femenino,negro,si,no,no,cafe
+Luis,masculino,rubio,no,si,si,azules
+Carla,femenino,cafe,si,no,no,verdes
+Pedro,masculino,negro,no,no,si,cafe
+Maria,femenino,rojo,si,si,no,azules
+Juan,masculino,cafe,no,no,no,verdes
+Sofia,femenino,rubio,si,no,no,cafe
+Diego,masculino,negro,no,si,si,negros
